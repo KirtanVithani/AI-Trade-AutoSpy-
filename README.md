@@ -50,11 +50,9 @@ Dark by default. The **Dark theme** switch at the bottom of the sidebar (top rig
 ```
 frontend/     React, TypeScript, Tailwind, Plotly
 backend/      FastAPI, SQLAlchemy, Upstox client, detectors, AI, ML
-cpp-engine/   C++20 library, pybind11 module, benchmarks
-data/sample/  Synthetic candles and trades
+cpp-engine/   C++20 library, pybind11 module
 data/local/   Your database (created on first run, never committed)
-docs/         Architecture, database, API, metrics, AI, performance, limitations
-scripts/      setup, start, benchmark
+scripts/      setup, start
 ```
 
 For interface work, run `./scripts/start.sh` and `npm run dev` in `frontend/`, then open port 5173. API reference while running: http://127.0.0.1:8000/api/docs
@@ -66,4 +64,4 @@ For interface work, run `./scripts/start.sh` and `npm run dev` in `frontend/`, t
 - Upstox permits private use, including long-term local storage. It does **not** permit showing or passing its market data to other people, free or paid. Each person must run their own copy with their own token. Do not host this app for others, and do not share your database.
 - The server listens on 127.0.0.1 only and has no login. Do not put it behind a tunnel or proxy.
 
-Read [docs/LIMITATIONS.md](docs/LIMITATIONS.md) for what is incomplete or untested. This is a journal and review tool, not investment advice.
+This is a journal and review tool, not investment advice.

@@ -2,7 +2,6 @@ cmake_minimum_required(VERSION 3.20)
 project(ata_engine VERSION 1.0.0 LANGUAGES CXX)
 
 option(ATA_BUILD_PYTHON "Build the pybind11 module" ON)
-option(ATA_BUILD_BENCH "Build benchmarks" OFF)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -32,9 +31,4 @@ if(ATA_BUILD_PYTHON)
   target_link_libraries(_core PRIVATE ata_core)
   target_compile_definitions(_core PRIVATE ATA_VERSION="${PROJECT_VERSION}")
   install(TARGETS _core DESTINATION ata_engine)
-endif()
-
-if(ATA_BUILD_BENCH)
-  add_executable(ata_bench bench/bench.cpp)
-  target_link_libraries(ata_bench PRIVATE ata_core)
 endif()

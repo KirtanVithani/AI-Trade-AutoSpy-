@@ -1,4 +1,4 @@
-"""Database schema. See docs/DATABASE.md for the reasoning behind each table."""
+"""Database schema."""
 from __future__ import annotations
 
 from sqlalchemy import (

@@ -130,7 +130,7 @@ BootstrapResult bootstrap(const std::vector<std::int64_t>& net_e4, std::size_t p
         }
     };
     if (threads == 0) threads = std::max(1U, std::thread::hardware_concurrency());
-    // Below ~1M draws, starting threads costs more than it saves (see docs/PERFORMANCE.md).
+    // Below ~1M draws, starting threads costs more than it saves.
     if (paths * n < 1'000'000) threads = 1;
     threads = static_cast<unsigned>(std::min<std::size_t>(threads, paths));
     if (threads <= 1) run(0, paths);
